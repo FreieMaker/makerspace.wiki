@@ -5,11 +5,13 @@ Wir haben folgende Geräte im Makerspace:
 * 3D Drucker Dremel 3D20#2
 * 3D Drucker Geeetech A10T (Multimaterial)
 * SLA 3D Drucker
-* Lasercutter FabCore 40W CO~2~
-* UV Drucker
 * Stickmaschine
+* Lasercutter FabCore 40W CO<sub>2</sub>
+* UV Drucker
 * Schneideplotter
 * Transferpresse
 * Vakuum-Tiefziehgerät
-* HTC Vive
+* VR-Brille HTC Vive
 * Proxxon Micro Tischfräse
+* Lötstation mit Zubehör
+* Diverse Kleingeräte (Dremel, Bohrer, ...)
