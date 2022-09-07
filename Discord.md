@@ -1,0 +1,1 @@
+Uns findet ihr auch auf Discord: https://discord.gg/FRPbrSP
