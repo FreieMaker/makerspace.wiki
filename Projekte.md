@@ -1,0 +1,3 @@
+Folgende Projekte wurden im Makerspace umgesetzt:
+
+...
