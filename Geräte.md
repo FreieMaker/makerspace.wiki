@@ -5,7 +5,7 @@ Wir haben folgende Geräte im Makerspace:
   * 3D Drucker Dremel 3D20
   * 3D Drucker Dremel 3D20#2
   * 3D Drucker Geeetech A10T (Multimaterial)
-* [SLA 3D Drucker](SLA-3D-Drucker) (Kunstharz, momentan nicht öffentlich zugänglich)
+* [SLA 3D Drucker](SLA-3D-Drucker) (mit Kunstharz, momentan nicht öffentlich zugänglich)
 * [Stickmaschine](Stickmaschine)
 * [Lasercutter FabCore 40W CO<sub>2</sub>](Lasercutter)
 * [UV Drucker](UV-Drucker)
