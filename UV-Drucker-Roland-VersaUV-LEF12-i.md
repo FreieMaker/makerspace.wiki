@@ -8,3 +8,14 @@ eps jpeg pdf ps prn tiff vw rvwd rvw
 
 Menü Ansicht "Layout Fenster" aktivieren.
 ![image](https://user-images.githubusercontent.com/5324513/189202059-a7457a25-9e54-4d80-8a7d-c5bc79f84100.png)
+
+Im Layout Fenster das gewünschte Bild doppelklicken um in die Ansicht "Job-Einstellungen" zu gelangen.
+
+Mediengröße einstellen (Medium zum Abmessen aufs Druckbett legen). 
+Skalierung anhand der Vorschau einstellen.
+
+![image](https://user-images.githubusercontent.com/5324513/189206311-21e681b0-7ccb-4da4-85b7-34af838a3f7c.png)
+
+Am Drucker die Taste SETUP festhalten, bis man in den Setup Modus gelangt, hier kann die Höhe eingemessen werden, entweder mit den Pfeiltasten runterfahren, Objekt nach hinten fahren, dann wieder bis zum Anschlag hochfahren (bei nicht gleichmäßig hohem Objekt höchsten Punkt berücksichtigen).
+
+Anschließend den Nullpunkt (hintere linke Ecke) auswählen (mit Pfeiltasten am Drucker) und somit die Objektdimension bestimmen.
