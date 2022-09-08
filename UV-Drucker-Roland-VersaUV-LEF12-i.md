@@ -29,6 +29,4 @@ Zurück am PC in den Job-Einstellungen auf das 2. Untermenü "Qualität" wechsel
 
 Weiter unten im Menü "Spezialfarbe" z.B. "Gloss" für einen glänzenden Überlack auswählen.
 
-![image](https://user-images.githubusercontent.com/5324513/189212876-fecc48f4-cb74-42fb-b625-f120e6db1d82.png)
-
 ![image](https://user-images.githubusercontent.com/5324513/189212995-3160c5d4-baf1-4d26-ab2a-d314bc26f539.png)
