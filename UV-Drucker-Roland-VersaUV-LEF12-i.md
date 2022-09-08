@@ -24,8 +24,11 @@ Mit der ENTER Taste bestätigen.
 
 Zurück am PC in den Job-Einstellungen auf das 2. Untermenü "Qualität" wechseln und z.B. Medientyp "Generic with Special Effects" wählen.
 
+![image](https://user-images.githubusercontent.com/5324513/189212876-fecc48f4-cb74-42fb-b625-f120e6db1d82.png)
+
+
 Weiter unten im Menü "Spezialfarbe" z.B. "Gloss" für einen glänzenden Überlack auswählen.
 
-![Uploading image.png…]()
+![image](https://user-images.githubusercontent.com/5324513/189212876-fecc48f4-cb74-42fb-b625-f120e6db1d82.png)
 
-Am PC 
+![image](https://user-images.githubusercontent.com/5324513/189212995-3160c5d4-baf1-4d26-ab2a-d314bc26f539.png)
