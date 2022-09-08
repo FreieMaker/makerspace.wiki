@@ -19,3 +19,13 @@ Skalierung anhand der Vorschau einstellen.
 Am Drucker die Taste SETUP festhalten, bis man in den Setup Modus gelangt, hier kann die Höhe eingemessen werden, entweder mit den Pfeiltasten runterfahren, Objekt nach hinten fahren, dann wieder bis zum Anschlag hochfahren (bei nicht gleichmäßig hohem Objekt höchsten Punkt berücksichtigen).
 
 Anschließend den Nullpunkt (hintere linke Ecke) auswählen (mit Pfeiltasten am Drucker) und somit die Objektdimension bestimmen.
+
+Mit der ENTER Taste bestätigen.
+
+Zurück am PC in den Job-Einstellungen auf das 2. Untermenü "Qualität" wechseln und z.B. Medientyp "Generic with Special Effects" wählen.
+
+Weiter unten im Menü "Spezialfarbe" z.B. "Gloss" für einen glänzenden Überlack auswählen.
+
+![Uploading image.png…]()
+
+Am PC 
