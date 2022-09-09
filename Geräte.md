@@ -7,7 +7,7 @@ Wir haben folgende Geräte im Makerspace:
   * 3D Drucker Geeetech A10T (Multimaterial)
 * [SLA 3D Drucker](SLA-3D-Drucker) (mit Kunstharz, momentan nicht öffentlich zugänglich)
 * [Stickmaschine](Stickmaschine)
-* Lasercutter [FabCore 40W CO<sub>2</sub>](FabCore40)
+* Lasercutter [FabCreator FabCore 40W CO<sub>2</sub>](FabCore40)
 * UV Drucker [Roland VersaUV LEF12 i](UV-Drucker)
 * Schneideplotter [Silhouette Cameo](Schneideplotter)
 * [Transferpresse](Transferpresse)
