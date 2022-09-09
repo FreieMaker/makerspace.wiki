@@ -9,7 +9,7 @@ Wir haben folgende Geräte im Makerspace:
 * [Stickmaschine](Stickmaschine)
 * Lasercutter [FabCore 40W CO<sub>2</sub>](FabCore40)
 * UV Drucker [Roland VersaUV LEF12 i](UV-Drucker)
-* [Schneideplotter Silhouette Cameo](Schneideplotter)
+* Schneideplotter [Silhouette Cameo](Schneideplotter)
 * [Transferpresse](Transferpresse)
 * [Vakuum-Tiefziehgerät](Tiefziehgerät)
 * [VR-Brille HTC Vive](VR-Brille)
