@@ -24,10 +24,15 @@ Anschließend den Nullpunkt (hintere linke Ecke) auswählen (mit Pfeiltasten am 
 
 Mit der ENTER Taste bestätigen.
 
-Zurück am PC in den Job-Einstellungen auf das 2. Untermenü "Qualität" wechseln und z.B. Medientyp "Generic with Special Effects" wählen.
+Zurück am PC in den Job-Einstellungen auf das 2. Untermenü "Qualität" wechseln und z.B. Medientyp "Generic with Special Effects" wählen. Eventuell hier auch nur "Generic" und dann 
 
 ![image](https://user-images.githubusercontent.com/5324513/189212876-fecc48f4-cb74-42fb-b625-f120e6db1d82.png)
 
+![2022-09-22_21-58_1](https://user-images.githubusercontent.com/5324513/191840219-98d4e96c-1f42-4c36-87b9-644a929543be.png)
+
+Dannn im letzten Reiter "Spezialfarbpalette generieren" auswählen und "White". Ggf. mit der Größenkorrektur die weiße Grundfläche verkleinern.
+
+![2022-09-22_21-59](https://user-images.githubusercontent.com/5324513/191840403-5b881d12-2ea9-423d-9647-792e4a30bbea.png)
 
 Weiter unten im Menü "Spezialfarbe" z.B. "Gloss" für einen glänzenden Überlack auswählen.
 
