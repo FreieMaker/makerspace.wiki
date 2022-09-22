@@ -55,7 +55,7 @@ Mit den Pfeiltasten die Platte so nach hinten fahren, dass das Objekt mit der h�
 
 Im Anschluss wird der Nullpunkt (unten rechts) mit ENTER bestätigt. Nun mit den Pfeiltasten die Fläche des zu bedruckenden Objekts bestimmen. Hierzu schaltet sich der Laser an. Die Zeit hierzu ist begrenzt, lieber einmal grob einstellen und dann erneut genau bestimmen. Mit ENTER bestätigen, der Drucker ist jetzt bereit zum Drucken.
 ![84eb03b8-1124-4e9a-9393-27ce248a696d](https://user-images.githubusercontent.com/5324513/191834834-f48f9f72-20e9-496f-b9f7-ca6c74f0a193.jpg)
-
+Mit ENTER bestätigen, der Drucker ist jetzt bereit zum Drucken.
 ![image](https://user-images.githubusercontent.com/5324513/191834480-8c45b885-0dab-402f-bc97-84d602469ed0.png)
 
 
