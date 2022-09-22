@@ -32,3 +32,9 @@ Zurück am PC in den Job-Einstellungen auf das 2. Untermenü "Qualität" wechsel
 Weiter unten im Menü "Spezialfarbe" z.B. "Gloss" für einen glänzenden Überlack auswählen.
 
 ![image](https://user-images.githubusercontent.com/5324513/189212995-3160c5d4-baf1-4d26-ab2a-d314bc26f539.png)
+
+Am Drucker SETUP lange drücken bis "SETUP MEDIA" im Display erscheint. Dann noch einmal SETUP kurz drücken, es erscheint die Höhe "Height". Die Platte mit der Taste "TABLE DOWN" so weit runterfahren, dass das Objekt auf jeden Fall unter den Schlitten passt, mit den Pfeiltasten die Platte so nach hinten fahren, dass das Objekt mit der höchsten Stelle unter dem Schlitten liegt. Mit "TABLE UP" das Objekt zum Schlitten hochfahren und mit ENTER bestätigen.
+
+Im Anschluss wird der Nullpunkt (unten rechts) mit ENTER bestätigt. Nun mit den Pfeiltasten die Fläche des zu bedruckenden Objekts bestimmen. Hierzu schaltet sich der Laser an. Die Zeit hierzu ist begrenzt, lieber einmal grob einstellen und dann erneut genau bestimmen. Mit ENTER bestätigen, der Drucker ist jetzt bereit zum Drucken.
+
+Im Programm den Druck mit dem Druckersymbol starten.
