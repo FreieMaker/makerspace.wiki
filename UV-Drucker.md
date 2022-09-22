@@ -33,9 +33,31 @@ Weiter unten im Menü "Spezialfarbe" z.B. "Gloss" für einen glänzenden Überla
 
 ![image](https://user-images.githubusercontent.com/5324513/189212995-3160c5d4-baf1-4d26-ab2a-d314bc26f539.png)
 
-Am Drucker SETUP lange drücken bis "SETUP MEDIA" im Display erscheint. Dann noch einmal SETUP kurz drücken, es erscheint die Höhe "Height". Die Platte mit der Taste "TABLE DOWN" so weit runterfahren, dass das Objekt auf jeden Fall unter den Schlitten passt, mit den Pfeiltasten die Platte so nach hinten fahren, dass das Objekt mit der höchsten Stelle unter dem Schlitten liegt. Mit "TABLE UP" das Objekt zum Schlitten hochfahren und mit ENTER bestätigen.
+Objekt in den Drucker auf die Platte legen, nach vorne rechts ausrichten:
+
+![image](https://user-images.githubusercontent.com/5324513/191835282-7bbd2417-7e1b-4667-b741-e0dd94deccc5.png)
+
+Dann direkt wieder den Deckel schließen, der Deckel sollte währen des weiteren Vorgehens geschlossen bleiben!
+
+Am Drucker SETUP lange drücken bis "SETUP MEDIA" im Display erscheint. Dann noch einmal SETUP kurz drücken, es erscheint die Höhe "Height".
+
+![dcf57cd5-5859-4b0e-a0e4-dc10fdf3e194](https://user-images.githubusercontent.com/5324513/191835742-4144385b-a221-420f-841b-aef66c6d4e13.jpg)
+
+
+Die Platte mit der Taste "TABLE DOWN" so weit runterfahren, dass das Objekt auf jeden Fall unter den Schlitten passt.
+
+![0c4e3c5f-b263-487d-8c4e-8639082a806e](https://user-images.githubusercontent.com/5324513/191835509-09c9cf2d-cfa6-440d-9b1f-1eafd9f51819.jpg)
+
+Mit den Pfeiltasten die Platte so nach hinten fahren, dass das Objekt mit der höchsten Stelle unter dem Schlitten liegt. Mit "TABLE UP" das Objekt zum Schlitten hochfahren und mit ENTER bestätigen.
+
+![2b25e811-00fc-45bb-8513-ef95df049462](https://user-images.githubusercontent.com/5324513/191835025-e21a1f13-a742-432b-9be5-9a2763cc86d9.jpg)
+
 
 Im Anschluss wird der Nullpunkt (unten rechts) mit ENTER bestätigt. Nun mit den Pfeiltasten die Fläche des zu bedruckenden Objekts bestimmen. Hierzu schaltet sich der Laser an. Die Zeit hierzu ist begrenzt, lieber einmal grob einstellen und dann erneut genau bestimmen. Mit ENTER bestätigen, der Drucker ist jetzt bereit zum Drucken.
+![84eb03b8-1124-4e9a-9393-27ce248a696d](https://user-images.githubusercontent.com/5324513/191834834-f48f9f72-20e9-496f-b9f7-ca6c74f0a193.jpg)
+
+![image](https://user-images.githubusercontent.com/5324513/191834480-8c45b885-0dab-402f-bc97-84d602469ed0.png)
+
 
 Im Programm den Druck mit dem Druckersymbol starten.
 ![image](https://user-images.githubusercontent.com/5324513/191834141-bcbb2c10-8f30-4f39-b0f8-661b80f30a41.png)
