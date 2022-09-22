@@ -38,3 +38,5 @@ Am Drucker SETUP lange drücken bis "SETUP MEDIA" im Display erscheint. Dann noc
 Im Anschluss wird der Nullpunkt (unten rechts) mit ENTER bestätigt. Nun mit den Pfeiltasten die Fläche des zu bedruckenden Objekts bestimmen. Hierzu schaltet sich der Laser an. Die Zeit hierzu ist begrenzt, lieber einmal grob einstellen und dann erneut genau bestimmen. Mit ENTER bestätigen, der Drucker ist jetzt bereit zum Drucken.
 
 Im Programm den Druck mit dem Druckersymbol starten.
+![image](https://user-images.githubusercontent.com/5324513/191834141-bcbb2c10-8f30-4f39-b0f8-661b80f30a41.png)
+
