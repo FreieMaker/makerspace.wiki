@@ -1,8 +1,8 @@
 Wir haben folgende Geräte im Makerspace:
 
-* [3D Drucker](3D-Drucker) (mit Filament, FDM/FFF)
+* 3D-Drucker (mit Filament, FDM/FFF)
   * 3D Drucker Prusa Mendel
-  * 3D Drucker Dremel 3D20
+  * 3D Drucker Dremel [3D20](3D20)
   * 3D Drucker Dremel 3D20#2
   * 3D Drucker Geeetech A10T (Multimaterial)
 * [SLA 3D Drucker](SLA-3D-Drucker) (mit Kunstharz, momentan nicht öffentlich zugänglich)
