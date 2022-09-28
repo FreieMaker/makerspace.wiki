@@ -12,8 +12,8 @@ Wir haben folgende Geräte im Makerspace:
 * Schneideplotter [Silhouette Cameo](Schneideplotter)
 * [Transferpresse](Transferpresse)
 * Vakuum-Tiefziehgerät
-* VR-Brille HTC Vive](VR-Brille
-* [Kleine Holzwerkstatt](Holzwerkstatt)
+* VR-Brille HTC Vive
+* Kleine Holzwerkstatt
   * Proxxon Micro Tischfräse
   * Dremel, Bohrer, etc.
 * Kleine Elektronikwerkstatt
