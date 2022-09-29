@@ -7,6 +7,7 @@ Vorbereitet wird der Druck am "großen" Minitower-PC links neben dem UV Drucker.
 Vorlage laden: Menü Datei - Vorgang zu Warteschlange hinzufügen - Warteschlange A
 Die Datei muss in einem der folgenden Formate vorliegen:
 eps jpeg pdf ps prn tiff vw rvwd rvw
+Für Transparenz und verschiedene andere Effekte am besten EPS verwenden.
 
 Menü Ansicht "Layout Fenster" aktivieren.
 ![image](https://user-images.githubusercontent.com/5324513/189202059-a7457a25-9e54-4d80-8a7d-c5bc79f84100.png)
