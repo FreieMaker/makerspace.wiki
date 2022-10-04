@@ -17,7 +17,7 @@ Vorbereitung am PC:
    - `0.12mm Fine` = feinstmöglicher Druck, nur für kleine Objekte geeignet (Bitte beachte, dass die Qualität von Details in der Draufsicht kaum durch diese Einstellungen beeinflusst werden kann. Diese werden vor allem durch die verbaute 0.6mm-Düse bestimmt.)
 <img width="432" alt="grafik" src="https://user-images.githubusercontent.com/4430527/193908516-1a00ca73-b1f8-4319-819f-5bddb7bf7c0a.png">
 
- 6. Falls nötig [Stützstrukturen konfigurieren](https://help.prusa3d.com/de/article/stutzstrukturen_1698) (Falls hier Unsicherheit besteht kann dies auch später geschehen, siehe Punkt 8)
+ 6. Falls nötig [Stützstrukturen einstellen](https://help.prusa3d.com/de/article/stutzstrukturen_1698) (Falls hier Unsicherheit besteht kann dies auch später geschehen, siehe Punkt 8)
  7. Falls erforderlich die Fülldichte ändern (die voreingestellten 15% passen für die allermeisten Objekte)
  8. Mit dem Stapelsymbol links unten die Vorschau auswählen und den vorbereiteten Druck kontrollieren ([mehr dazu](https://help.prusa3d.com/de/article/erster-druck-mit-prusaslicer_1753)). Unten in der rechten Spalte wird die Druckdauer angezeigt. Man kann sich jetzt auch noch problemlos umentscheiden und andere Einstellungen wählen. Die Vorschau und geschätzte Druckzeit aktualisieren sich automatisch.
 
@@ -37,3 +37,5 @@ Druck am CR-10 Mini:
  3. Den Drehschalter drücken und im Menü ganz unten "Print from SD" auswählen und anschließend bestätigen
  4. Der Druck findet statt.
  5. Das Objekt ablösen (ohne Werkzeug und ohne Kraft). Falls es sich nicht (leicht) löst, die Metallclips entfernen und die biegsame Druckoberfläche abnehmen. Durch biegen (nicht knicken) lässt sich der Druck sehr leicht "abschälen".
+
+Den Drucker bitte nach dem Druck mindestens 10 Minuten eingeschaltet lassen damit er kontrolliert abkühlt (im Zweifel einfach anlassen).
