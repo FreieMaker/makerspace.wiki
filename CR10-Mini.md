@@ -5,7 +5,7 @@ Was brauche ich?
  - Micro-SD-Karte mit USB-Adapter (in der Regel vor Ort vorhanden, falls verfügbar sicherheitshalber mitbringen)
 
 Vorbereitung am PC:
- 1. Falls noch nicht geschehen Tower-PC einschalten und Programm PrusaSlicer starten
+ 1. Falls noch nicht geschehen, Tower-PC einschalten und Programm PrusaSlicer starten
  2. 3D-Modell in PrusaSlicer ziehen und gegebenenfalls ausrichten ([mehr dazu](https://help.prusa3d.com/de/article/erster-druck-mit-prusaslicer_1753))
  3. Sicherstellen, dass in der rechten Spalte als Drucker `Creality CR-10 Mini` ausgewählt ist
  4. Das korrekte Filament auswählen (z.B. für PLA `CR10M Generic PLA`)
@@ -18,7 +18,7 @@ Vorbereitung am PC:
 <img width="432" alt="grafik" src="https://user-images.githubusercontent.com/4430527/193908516-1a00ca73-b1f8-4319-819f-5bddb7bf7c0a.png">
 
  6. Falls nötig [Stützstrukturen einstellen](https://help.prusa3d.com/de/article/stutzstrukturen_1698) (Falls hier Unsicherheit besteht kann dies auch später geschehen, siehe Punkt 8)
- 7. Falls erforderlich die Fülldichte ändern (die voreingestellten 15% passen für die allermeisten Objekte)
+ 7. Falls erforderlich Fülldichte ändern (die voreingestellten 15% passen für die allermeisten Objekte)
  8. Mit dem Stapelsymbol links unten die Vorschau auswählen und den vorbereiteten Druck kontrollieren ([mehr dazu](https://help.prusa3d.com/de/article/erster-druck-mit-prusaslicer_1753)). Unten in der rechten Spalte wird die Druckdauer angezeigt. Man kann sich jetzt auch noch problemlos umentscheiden und andere Einstellungen wählen. Die Vorschau und geschätzte Druckzeit aktualisieren sich automatisch.
 
 <img width="211" alt="grafik" src="https://user-images.githubusercontent.com/4430527/193911171-15ec0873-8dca-4261-825d-1aeb2f729e31.png">
@@ -33,9 +33,9 @@ Vorbereitung am PC:
 Druck am CR-10 Mini:
  1. Die SD-Karte in die SD-Kartenleserverlängerung einsetzen (Kontakte nach unten)
  2. Den Drucker mit dem Wippschalter hinten links an der schwarzen Metallbox einschalten
- 3. Kontrollieren: PLA-Filament ist eingelegt und nicht verwickelt, das Druckbett ist frei, es ist kein Metallclip links an der Vorderkante befestigt, und das Bett lässt sich ganz bis nach hinten schieben ohne, dass das Kabel links hinten abknickt (ggf. die Metallbox nach rechts schieben, so dass das Kabel vorbeikommt)
+ 3. Kontrollieren: PLA-Filament ist eingelegt und nicht verheddert, das Druckbett ist frei und sauber, es ist kein Metallclip links an der Vorderkante befestigt, und das Bett lässt sich ganz bis an den hinteren Anschlag schieben, ohne, dass das Kabel links hinten gegen die Metallbox stößt (ggf. die Metallbox weiter nach rechts schieben, so dass das Kabel links daran vorbeikommt)
  3. Den Drehschalter drücken und im Menü ganz unten "Print from SD" auswählen und anschließend bestätigen
- 4. Der Druck findet statt.
+ 4. Der Druck findet statt
  5. Das Objekt ablösen (ohne Werkzeug und ohne Kraft). Falls es sich nicht (leicht) löst, die Metallclips entfernen und die biegsame Druckoberfläche abnehmen. Durch biegen (nicht knicken) lässt sich der Druck sehr leicht "abschälen".
 
 Den Drucker bitte nach dem Druck mindestens 10 Minuten eingeschaltet lassen damit er kontrolliert abkühlt (im Zweifel einfach anlassen).
