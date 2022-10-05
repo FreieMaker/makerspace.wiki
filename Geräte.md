@@ -1,7 +1,7 @@
 Wir haben folgende Geräte im Makerspace:
 
 * 3D-Drucker (mit Filamentspulen, FDM/FFF)
-  * Dremel [3D20](3D20) (zwei Stück, PLA/TPU, 23x15x14)
+  * [Dremel 3D20](3D20) (zwei Stück, PLA/TPU, 23x15x14)
   * [CR-10 Mini](CR10-Mini) (PLA/PETG/TPU, 30x22x30)
   * [Geeetech A10T](A10T) (Multimaterial, PLA/PETG, 22x22x26)
   * Prusa Mendel (Exponat als historisches Zeugnis)
