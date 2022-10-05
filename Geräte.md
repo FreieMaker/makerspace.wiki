@@ -1,10 +1,10 @@
 Wir haben folgende Geräte im Makerspace:
 
-* 3D-Drucker (mit Filament, FDM/FFF)
-  * 3D-Drucker Dremel [3D20](3D20) (zwei verfügbar, PLA/TPU, 23x15x14)
-  * 3D-Drucker [CR-10 Mini](CR10-Mini) (PLA/PETG/TPU, 30x22x30)
-  * 3D-Drucker [Geeetech A10T](A10T) (Multimaterial, PLA/PETG, 22x22x26)
-  * 3D-Drucker Prusa Mendel (Exponat als historisches Zeugnis)
+* 3D-Drucker (mit Filamentspulen, FDM/FFF)
+  * Dremel [3D20](3D20) (zwei Stück, PLA/TPU, 23x15x14)
+  * [CR-10 Mini](CR10-Mini) (PLA/PETG/TPU, 30x22x30)
+  * [Geeetech A10T](A10T) (Multimaterial, PLA/PETG, 22x22x26)
+  * Prusa Mendel (Exponat als historisches Zeugnis)
 * SLA 3D-Drucker (mit Kunstharz, momentan nicht öffentlich zugänglich)
 * [Stickmaschine](Stickmaschine)
 * Lasercutter [FabCreator FabCore 40W CO<sub>2</sub>](FabCore40)
