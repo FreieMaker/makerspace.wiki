@@ -35,8 +35,8 @@ Vorbereitung am PC:
 Druck am CR-10 Mini:
  1. Die SD-Karte in die SD-Kartenleserverlängerung einsetzen (Kontakte nach unten)
  2. Den Drucker mit dem Wippschalter hinten an der schwarzen Metallbox einschalten
- 3. Kontrollieren: PLA-Filament ist eingelegt und nicht verheddert, das Druckbett ist frei und sauber, es ist kein Metallclip links an der Vorderkante befestigt, und das Bett lässt sich ganz bis an den hinteren Anschlag schieben, ohne, dass das Kabel links hinten gegen die Metallbox stößt (ggf. die Metallbox weiter nach rechts schieben, so dass das Kabel links daran vorbeikommt)
- 4. Bitte *nicht* an den weißen Rädern unter dem Druckbett drehen!
+ 3. Kontrollieren: PLA-Filament ist eingelegt und nicht verheddert, das Druckbett ist frei und sauber, es ist kein Metallclip links an der Vorderkante befestigt, und das Bett lässt sich ganz bis an den hinteren Anschlag schieben, ohne dass das Kabel links hinten irgendwo gegen stößt. 
+    Bitte *nicht* an den weißen Rädern unter dem Druckbett drehen!
  5. Den Drehschalter am Display drücken und im Menü ganz unten "Print from SD" auswählen und anschließend bestätigen
  6. Der Druck findet statt
  7. Das Objekt ablösen (ohne Werkzeug und ohne Kraft). Falls es sich nicht (leicht) löst, die Metallclips entfernen und die magnetische Druckoberfläche abnehmen. Durch vorsichtiges biegen (nicht knicken) lässt sich der Druck sehr leicht "abschälen".
