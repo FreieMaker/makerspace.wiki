@@ -1,4 +1,6 @@
-Der CR-10 Mini ist ein recht zuverlässiger mittelgroßer Drucker, dessen Einstellungen wir für Gebrauchsobjekte optimiert haben.
+Unser CR-10 Mini ist ein recht zuverlässiger mittelgroßer Drucker, dessen Einstellungen wir für Gebrauchsobjekte optimiert haben.
+
+<img width="800" alt="grafik" src="https://user-images.githubusercontent.com/4430527/194406050-9311b4e0-e65d-4712-9474-2c58189e7032.png">
 
 Was brauche ich?
  - 3D-Modell zum Drucken (Datei mit Endung stl, step, 3mf oder obj). Wenn Du selbst etwas konstruieren möchtest, sprich uns gerne an.
@@ -32,10 +34,11 @@ Vorbereitung am PC:
 
 Druck am CR-10 Mini:
  1. Die SD-Karte in die SD-Kartenleserverlängerung einsetzen (Kontakte nach unten)
- 2. Den Drucker mit dem Wippschalter hinten links an der schwarzen Metallbox einschalten
+ 2. Den Drucker mit dem Wippschalter hinten an der schwarzen Metallbox einschalten
  3. Kontrollieren: PLA-Filament ist eingelegt und nicht verheddert, das Druckbett ist frei und sauber, es ist kein Metallclip links an der Vorderkante befestigt, und das Bett lässt sich ganz bis an den hinteren Anschlag schieben, ohne, dass das Kabel links hinten gegen die Metallbox stößt (ggf. die Metallbox weiter nach rechts schieben, so dass das Kabel links daran vorbeikommt)
- 3. Den Drehschalter drücken und im Menü ganz unten "Print from SD" auswählen und anschließend bestätigen
- 4. Der Druck findet statt
- 5. Das Objekt ablösen (ohne Werkzeug und ohne Kraft). Falls es sich nicht (leicht) löst, die Metallclips entfernen und die biegsame Druckoberfläche abnehmen. Durch biegen (nicht knicken) lässt sich der Druck sehr leicht "abschälen".
+ 4. Bitte *nicht* an den weißen Rädern unter dem Druckbett drehen!
+ 5. Den Drehschalter am Display drücken und im Menü ganz unten "Print from SD" auswählen und anschließend bestätigen
+ 6. Der Druck findet statt
+ 7. Das Objekt ablösen (ohne Werkzeug und ohne Kraft). Falls es sich nicht (leicht) löst, die Metallclips entfernen und die magnetische Druckoberfläche abnehmen. Durch vorsichtiges biegen (nicht knicken) lässt sich der Druck sehr leicht "abschälen".
 
 Den Drucker bitte nach dem Druck mindestens 10 Minuten eingeschaltet lassen damit er kontrolliert abkühlt (im Zweifel einfach anlassen).
