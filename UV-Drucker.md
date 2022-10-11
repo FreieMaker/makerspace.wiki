@@ -4,15 +4,18 @@ Link zur offiziellen Dokumentation: [Roland LEF-12i](https://downloadcenter.rola
 
 Vorbereitet wird der Druck am "großen" Minitower-PC links neben dem UV Drucker. Unter dem Benutzer "Freie Maker" das Tool "VersaWorks" starten.
 
-Vorlage laden: Menü Datei - Vorgang zu Warteschlange hinzufügen - Warteschlange A
+Vorlage laden: Menü Datei - Auftrag zu Warteschlange hinzufügen - Warteschlange A
 Die Datei muss in einem der folgenden Formate vorliegen:
+```
 eps jpeg pdf ps prn tiff vw rvwd rvw
+```
 Für Transparenz und verschiedene andere Effekte am besten EPS verwenden.
 
-Menü Ansicht "Layout Fenster" aktivieren.
+Optional: Im Menü Ansicht "Layout Fenster" aktivieren.
 ![image](https://user-images.githubusercontent.com/5324513/189202059-a7457a25-9e54-4d80-8a7d-c5bc79f84100.png)
+Gegebenenfalls zum Objekt scrollen.
 
-Im Layout Fenster das gewünschte Bild doppelklicken um in die Ansicht "Job-Einstellungen" zu gelangen.
+In Warteschlange A (ganz unten) oder im Layoutfenster das Bild doppelklicken um in die Ansicht "Job-Einstellungen" zu gelangen.
 
 Mediengröße einstellen (Medium zum Abmessen aufs Druckbett legen). 
 Skalierung anhand der Vorschau einstellen.
@@ -25,7 +28,7 @@ Anschließend den Nullpunkt (hintere linke Ecke) auswählen (mit Pfeiltasten am 
 
 Mit der ENTER Taste bestätigen.
 
-Zurück am PC in den Job-Einstellungen auf das 2. Untermenü "Qualität" wechseln und z.B. Medientyp "Generic with Special Effects" wählen. Eventuell hier auch nur "Generic" und dann 
+Zurück am PC in den Job-Einstellungen auf das 2. Untermenü "Qualität" wechseln und z.B. Medientyp "Generic with Special Effects" wählen. Eventuell hier auch nur "Generic" und dann falls erforderlich den Modus von CMYK(v) auf White->CMYK(v) ändern.
 
 ![image](https://user-images.githubusercontent.com/5324513/189212876-fecc48f4-cb74-42fb-b625-f120e6db1d82.png)
 
