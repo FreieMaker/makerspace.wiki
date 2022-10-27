@@ -1,5 +1,7 @@
 Unser CR-10 Mini ist ein recht zuverlässiger mittelgroßer Drucker, dessen Einstellungen wir für Gebrauchsobjekte optimiert haben.
 
+[Zugriff auf Octoprint](http://cr10mini) ist möglich (Zugangsdaten bei Betreuern erfragen).
+
 <img width="800" alt="grafik" src="https://user-images.githubusercontent.com/4430527/194406050-9311b4e0-e65d-4712-9474-2c58189e7032.png">
 
 Was brauche ich?
