@@ -1,17 +1,19 @@
 Unser CR-10 Mini ist ein recht zuverlässiger mittelgroßer Drucker, dessen Einstellungen wir für Gebrauchsobjekte optimiert haben.
 
-[Zugriff auf Octoprint](http://cr10mini) ist möglich (Zugangsdaten bei Betreuern erfragen).
+[Zugriff über Octoprint](http://cr10mini) ist im lokalen WLAN möglich (Zugangsdaten bei Betreuern erfragen).
 
 <img width="800" alt="grafik" src="https://user-images.githubusercontent.com/4430527/194406050-9311b4e0-e65d-4712-9474-2c58189e7032.png">
 
-Was brauche ich?
+## Was ist nötig?
  - 3D-Modell zum Drucken (Datei mit Endung stl, step, 3mf oder obj). Wenn Du selbst etwas konstruieren möchtest, sprich uns gerne an.
- - Micro-SD-Karte mit USB-Adapter (in der Regel vor Ort vorhanden, falls verfügbar sicherheitshalber mitbringen)
 
-Vorbereitung am PC:
+## Was ist nicht nötig?
+Damit Andere den Drucker ebenso einfach verwenden können, bitte keine Änderungen am Drucker vornehmen (also nicht das Bett leveln, Firmwareparameter oder Verkabelung ändern) und bitte auch eventuell geänderte Einstellungen in PrusaSlicer nicht speichern.  
+
+## Vorbereitung am PC und Druck:
  1. Falls noch nicht geschehen, Tower-PC einschalten und Programm PrusaSlicer starten
  2. 3D-Modell in PrusaSlicer ziehen und gegebenenfalls ausrichten ([mehr dazu](https://help.prusa3d.com/de/article/erster-druck-mit-prusaslicer_1753))
- 3. Sicherstellen, dass in der rechten Spalte als Drucker `Creality CR-10 Mini` ausgewählt ist
+ 3. Sicherstellen, dass in der rechten Spalte als Drucker `CR10Mini Octoprint` ausgewählt ist
  4. Das korrekte Filament auswählen (z.B. für PLA `CR10M Generic PLA`)
  5. Die gewünschte Druckeinstellung auswählen. Die Möglichkeiten sind:
    - `0.20mm Standard` = Kompromiss zwischen Geschwindigkeit und Qualität - für die meisten Objekte empfohlen
@@ -27,20 +29,34 @@ Vorbereitung am PC:
 
 <img width="211" alt="grafik" src="https://user-images.githubusercontent.com/4430527/193911171-15ec0873-8dca-4261-825d-1aeb2f729e31.png">
 
- 9. Die SD-Karte am Tower-PC einführen. Ganz rechts unten erscheint ein kleiner Button zum exportieren auf den Wechseldatenträger. Hiermit das Ergebnis auf die SD-Karte exportieren und anschließend die SD-Karte mittels der nachfolgend angezeigten Meldung auswerfen.
+ 9. Den Drucker an der Mehrfachsteckdose einschalten
+10. Kontrollieren: PLA-Filament ist eingelegt und nicht verheddert, das Druckbett ist frei und sauber, es ist kein Metallclip links an der Vorderkante befestigt, und das Bett lässt sich ganz bis an den hinteren Anschlag schieben, ohne dass das Kabel links hinten irgendwo gegen stößt. 
+11. Um den Druck zum Drucker zu senden, in PrusaSlicer rechts unten auf den kleinen "G"-Button klicken. Im Dialog gegebenenfalls den Dateinamen anpassen und auf "Uploaden und Drucken" klicken. Der Drucker sollte jetzt mit dem Aufheizen und anschließend dem Druck beginnen.
+
+<img width="416" alt="grafik" src="https://user-images.githubusercontent.com/4430527/199839026-d5ecb787-23a0-48e5-a1f5-cf426c2d65f3.png">
+<img width="462" alt="grafik" src="https://user-images.githubusercontent.com/4430527/199839249-9d35f40b-452b-4bcd-a5cc-852a7a85de8b.png">
+
+12. Der Druck findet statt. Weitere Steuerung oder Abbruch des laufenden Drucks ist über das [Octoprint-Webinterface](http://cr10mini/) möglich (siehe auch grünes Icon auf dem Desktop des Towers.
+13. Das Objekt ablösen (ohne Werkzeug und ohne Kraft). Falls es sich nicht (leicht) löst, die Metallclips entfernen und die magnetische Druckoberfläche abnehmen. Durch vorsichtiges biegen (nicht knicken) lässt sich der Druck sehr leicht "abschälen".
+
+
+## Alternative: Drucken mit Micro-SD-Karte (statt Octoprint)
+
+Micro-SD-Karten und USB-Adapter sind in der Regel vor Ort vorhanden. Falls verfügbar, bitte sicherheitshalber mitbringen.
+
+Folge obiger Anleitung bis inklusive Schritt 8, und dann geht es hier weiter:
+
+ 9. Die SD-Karte am Tower-PC einführen. In PrusaSlicer erscheint ganz rechts unten ein kleiner Button zum exportieren auf den Wechseldatenträger. Hiermit das Ergebnis auf die SD-Karte exportieren und anschließend die SD-Karte mittels der nachfolgend angezeigten Meldung auswerfen.
 
 <img width="436" alt="grafik" src="https://user-images.githubusercontent.com/4430527/193913936-cbc60245-c541-40e7-a19b-38bb928d97f5.png">
 <img width="390" alt="grafik" src="https://user-images.githubusercontent.com/4430527/193914345-0271f9cb-1750-40e9-8d71-12ecb707c584.png">
 
 10. Falls gewünscht, die Datei mit dem Vorbereiteten Druck als 3mf-Datei speichern. Bitte *keine* geänderten Einstellungen speichern.
+11. Die SD-Karte in die SD-Kartenleserverlängerung einsetzen (Kontakte nach unten)
+12. Den Drucker an der Mehrfachsteckdose einschalten
+13. Kontrollieren: PLA-Filament ist eingelegt und nicht verheddert, das Druckbett ist frei und sauber, es ist kein Metallclip links an der Vorderkante befestigt, und das Bett lässt sich ganz bis an den hinteren Anschlag schieben, ohne dass das Kabel links hinten irgendwo gegen stößt. 
+14. Den Drehschalter am Display drücken und im Menü ganz unten "Print from SD" auswählen und anschließend bestätigen
+15. Der Druck findet statt
+16. Das Objekt ablösen (ohne Werkzeug und ohne Kraft). Falls es sich nicht (leicht) löst, die Metallclips entfernen und die magnetische Druckoberfläche abnehmen. Durch vorsichtiges biegen (nicht knicken) lässt sich der Druck sehr leicht "abschälen".
 
-Druck am CR-10 Mini:
- 1. Die SD-Karte in die SD-Kartenleserverlängerung einsetzen (Kontakte nach unten)
- 2. Den Drucker mit dem Wippschalter hinten an der schwarzen Metallbox einschalten
- 3. Kontrollieren: PLA-Filament ist eingelegt und nicht verheddert, das Druckbett ist frei und sauber, es ist kein Metallclip links an der Vorderkante befestigt, und das Bett lässt sich ganz bis an den hinteren Anschlag schieben, ohne dass das Kabel links hinten irgendwo gegen stößt. 
-    Bitte *nicht* an den weißen Rädern unter dem Druckbett drehen!
- 5. Den Drehschalter am Display drücken und im Menü ganz unten "Print from SD" auswählen und anschließend bestätigen
- 6. Der Druck findet statt
- 7. Das Objekt ablösen (ohne Werkzeug und ohne Kraft). Falls es sich nicht (leicht) löst, die Metallclips entfernen und die magnetische Druckoberfläche abnehmen. Durch vorsichtiges biegen (nicht knicken) lässt sich der Druck sehr leicht "abschälen".
-
-Den Drucker bitte nach dem Druck mindestens 10 Minuten eingeschaltet lassen damit er kontrolliert abkühlt (im Zweifel einfach anlassen).
+Für Betreuer: Beim Abschließen des Makerspaces bitte vor dem Ausschalten der Mehrfachsteckdose bitte [Octoprint herunterfahren](http://cr10mini) und nachsehen, ob der Drucker bereits kontrolliert abgekühlt is (80 Grad oder weniger).
