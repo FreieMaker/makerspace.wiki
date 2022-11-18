@@ -60,3 +60,7 @@ Folge obiger Anleitung bis inklusive Schritt 8, und dann geht es hier weiter:
 16. Das Objekt ablösen (ohne Werkzeug und ohne Kraft). Falls es sich nicht (leicht) löst, die Metallclips entfernen und die magnetische Druckoberfläche abnehmen. Durch vorsichtiges biegen (nicht knicken) lässt sich der Druck sehr leicht "abschälen".
 
 Für Betreuer: Beim Abschließen des Makerspaces bitte vor dem Ausschalten der Mehrfachsteckdose [Octoprint herunterfahren](http://cr10mini) und nachsehen, ob der Drucker bereits kontrolliert abgekühlt is (80 Grad oder weniger).
+
+[comment]: <> (Notizen zur Konfiguration)
+[comment]: <> (GPIO Nutzung auf nicht-Raspberry Pis: https://community.octoprint.org/t/notes-to-installing-octoprint-on-armbain/40278)
+[comment]: <> (GPIO PSU Control Plugin: https://plugins.octoprint.org/plugins/psucontrol_opigpio/)
