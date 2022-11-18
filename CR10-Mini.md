@@ -36,7 +36,7 @@ Damit Andere den Drucker ebenso einfach verwenden können, bitte keine Änderung
 <img width="416" alt="grafik" src="https://user-images.githubusercontent.com/4430527/199839026-d5ecb787-23a0-48e5-a1f5-cf426c2d65f3.png">
 <img width="462" alt="grafik" src="https://user-images.githubusercontent.com/4430527/199839249-9d35f40b-452b-4bcd-a5cc-852a7a85de8b.png">
 
-12. Der Druck findet statt. Weitere Steuerung oder Abbruch des laufenden Drucks ist über das [Octoprint-Webinterface](http://cr10mini/) möglich (siehe auch grünes Icon auf dem Desktop des Towers.
+12. Der Druck findet statt. Weitere Steuerung oder Abbruch des laufenden Drucks ist über das [Octoprint-Webinterface](http://cr10mini/) möglich (siehe auch grünes Icon auf dem Desktop des Towers).
 13. Das Objekt ablösen (ohne Werkzeug und ohne Kraft). Falls es sich nicht (leicht) löst, die Metallclips entfernen und die magnetische Druckoberfläche abnehmen. Durch vorsichtiges biegen (nicht knicken) lässt sich der Druck sehr leicht "abschälen".
 
 
@@ -44,7 +44,7 @@ Damit Andere den Drucker ebenso einfach verwenden können, bitte keine Änderung
 
 Micro-SD-Karten und USB-Adapter sind in der Regel vor Ort vorhanden. Falls verfügbar, bitte sicherheitshalber mitbringen.
 
-Folge obiger Anleitung bis inklusive Schritt 8, und dann geht es hier weiter:
+Folge obiger Anleitung bis einschließlich Schritt 8, und dann geht es hier weiter:
 
  9. Die SD-Karte am Tower-PC einführen. In PrusaSlicer erscheint ganz rechts unten ein kleiner Button zum exportieren auf den Wechseldatenträger. Hiermit das Ergebnis auf die SD-Karte exportieren und anschließend die SD-Karte mittels der nachfolgend angezeigten Meldung auswerfen.
 
@@ -59,8 +59,12 @@ Folge obiger Anleitung bis inklusive Schritt 8, und dann geht es hier weiter:
 15. Der Druck findet statt
 16. Das Objekt ablösen (ohne Werkzeug und ohne Kraft). Falls es sich nicht (leicht) löst, die Metallclips entfernen und die magnetische Druckoberfläche abnehmen. Durch vorsichtiges biegen (nicht knicken) lässt sich der Druck sehr leicht "abschälen".
 
-Für Betreuer: Beim Abschließen des Makerspaces bitte vor dem Ausschalten der Mehrfachsteckdose [Octoprint herunterfahren](http://cr10mini) und nachsehen, ob der Drucker bereits kontrolliert abgekühlt is (80 Grad oder weniger).
+## Infos für Betreuer:
+Beim Abschließen des Makerspaces bitte vor dem Ausschalten der Mehrfachsteckdose [Octoprint herunterfahren](http://cr10mini) und nachsehen, ob der Drucker bereits kontrolliert abgekühlt is (80 Grad oder weniger).
 
-[comment]: <> (Notizen zur Konfiguration)
-[comment]: <> (GPIO Nutzung auf nicht-Raspberry Pis: https://community.octoprint.org/t/notes-to-installing-octoprint-on-armbain/40278)
-[comment]: <> (GPIO PSU Control Plugin: https://plugins.octoprint.org/plugins/psucontrol_opigpio/)
+<details><summary>Notizen zur Octoprint-Konfiguration</summary>
+
+GPIO Nutzung auf nicht-Raspberry Pis: [https://community.octoprint.org/t/notes-to-installing-octoprint-on-armbain/40278/](https://community.octoprint.org/t/notes-to-installing-octoprint-on-armbain/40278/)
+
+GPIO PSU Control Plugin: [https://plugins.octoprint.org/plugins/psucontrol_opigpio/](https://plugins.octoprint.org/plugins/psucontrol_opigpio/)
+</details>
