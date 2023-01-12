@@ -28,7 +28,11 @@ Die Ansteuerung erfolgt am einfachsten über [Lightburn](https://lightburnsoftwa
 
 Eine Einführung in Lightburn findet sich [hier](https://docs.lightburnsoftware.com/BeginnerUITour.html) (Text) bzw. [hier](https://lightburnsoftware.com/pages/tutorials) (Videos-Tutorials).
 
-TODO: Wichtigste Schritte und Screenshots ...
+### Schnelleinstieg für Ungeduldige
+
+Mit den Werkzeugs-Icons am linken Rand wählt man den aktuellen Bearbeitungsmodus aus. Merke: dieser Modus bleibt solange bestehen bis man einen Anderen auswählt. Deswegen muss man z.B. nach dem Zeichnen eines Rechtecks zum Auswahlmodus (Mauspfeil) wechseln um das Rechteck zu verschieben.
+
+TODO weiter...
 
 ## Sonstiges
 
