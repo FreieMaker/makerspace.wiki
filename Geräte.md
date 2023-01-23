@@ -16,8 +16,9 @@ Wir haben folgende Geräte im Makerspace:
 * Kleine Holzwerkstatt
   * Proxxon Micro Tischfräse
   * Dremel, Bohrer, etc.
-* Kleine Elektronikwerkstatt
-  * [Lötstationen mit Zubehör](Loetstation)
+* [Kleine Elektronikwerkstatt](https://github.com/FreieMaker/makerspace/wiki/Elektronikwerkstatt)
+  * Lötstationen mit Zubehör
   * Oszilloskop
   * Multimeter, Kleinteile, etc.
+  * Labornetzteil
 
