@@ -22,7 +22,7 @@ Dann direkt wieder den Deckel schließen, der Deckel sollte währen des weiteren
 
 Nun wird Höhe, Nullpunkt und Druchbereich eingemessen. Im Folgenden wird beschrieben, wie die Einstellungen bei einem neuen Druckobjekt vorgenommen werden. Wenn Höhe, Null oder der Bereich genauso wie vorher sind, kann die jeweilige Einstellung einfach mit Enter bestätigt werden.
 
-Am Drucker SETUP lange drücken bis "SETUP MEDIA" im Display erscheint. Dann noch einmal SETUP kurz drücken, es erscheint die Höhe "Height".
+Falls das Druckerdisplay nicht "SETUP MEDIA" anzeigt, die Taste SETUP lange drücken bis "SETUP MEDIA" erscheint. Dann noch einmal SETUP kurz drücken, es erscheint die Höhe "Height".
 
 <img width=800 src="https://user-images.githubusercontent.com/5324513/191835742-4144385b-a221-420f-841b-aef66c6d4e13.jpg">
 
