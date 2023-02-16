@@ -7,7 +7,7 @@ Wir haben folgende Geräte im Makerspace:
   * Prusa Mendel (Exponat als historisches Zeugnis)
 * SLA 3D-Drucker (mit Kunstharz, momentan nicht öffentlich zugänglich)
 * [Stickmaschine](Stickmaschine)
-* Lasercutter [FabCreator FabCore 40W CO<sub>2</sub>](FabCore40)
+* Lasercutter [FabCreator FabCore 40W CO<sub>2</sub>](FabCore40) [Polymer Identification PDF](http://www.chymist.com/Polymer%20Identification.pdf)
 * UV-Drucker [Roland VersaUV LEF12 i](UV-Drucker)
 * Schneideplotter [Silhouette Cameo](Schneideplotter)
 * [Transferpresse](Transferpresse)
