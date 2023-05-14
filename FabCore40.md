@@ -12,7 +12,7 @@ Das offizielle Handbuch findet sich [hier](https://www.fabcreator.com/fabcore-ma
 
 Für kleinere Projekte und Tests haben wir Materialreste vorrätig. Schaut idealerweise mal vorbei, bevor Ihr auf Eigeninitiative Material anschafft. Erwiesenermaßen gut funktioniert: Pappelsperrholz, Balsaholz, Finnpappe, MDF Formaldehydfrei, Acryl (Plexiglas), PETG, PLA.
 
-Keinesfalls dürfen PVC, PETG/Teflon oder Styrole (ABS, PS, Styropor) geschnitten werden (Vergiftungsgefahr!). Sollte bereits Material vorhanden sein, hier eine Anleitung zum Testen: [Polymer_Identification.pdf](https://github.com/FreieMaker/makerspace/files/11472122/Polymer_Identification.pdf)
+Keinesfalls dürfen PVC, PTFE (Teflon) oder Styrole (ABS, PS, Styropor) geschnitten werden (Vergiftungsgefahr!). Sollte bereits Material vorhanden sein, hier eine Anleitung zum Testen: [Polymer_Identification.pdf](https://github.com/FreieMaker/makerspace/files/11472122/Polymer_Identification.pdf)
 
 ## Einschalten
 
