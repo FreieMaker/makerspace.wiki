@@ -80,8 +80,10 @@ Der weiße Untergrund ist nötig, wenn man nicht-weiße Objekte deckend bedrucke
 <img width=350 src="https://user-images.githubusercontent.com/5324513/191840219-98d4e96c-1f42-4c36-87b9-644a929543be.png">
 
 Dann im letzten Reiter "Spezialfarbpalette generieren" auswählen und "White". Ggf. mit der Größenkorrektur die weiße Grundfläche verkleinern.
+Anschliessend den Druckbereich für den weißen Unterlack auswählen: "Druckbereich", "Außerhalb Druckbereich", unter dem "Ganzen Bild".
 
 <img width=350 src="https://user-images.githubusercontent.com/5324513/191840403-5b881d12-2ea9-423d-9647-792e4a30bbea.png">
+<img width=350 src="https://github.com/FreieMaker/makerspace/blob/main/wiki-images/versaworks-transparenz-weiss.PNG">
 
 Weiter unten im Menü "Spezialfarbe" z.B. "Gloss" für einen glänzenden Überlack auswählen (ggf. abhängig von anderen Einstellungen nicht verfügbar.
 
