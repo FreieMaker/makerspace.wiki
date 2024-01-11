@@ -8,7 +8,7 @@ Unser Ender 2 Pro ist ein Relativ Zuverlässiger und Kleiner FDM 3D Drucker der 
 
 ### Was ist nicht nötig?
 
-Damit Andere den Drucker ebenso einfach verwenden können, bitte keine Änderungen am Drucker vornehmen (also nicht das Bett leveln, Firmwareparameter oder Verkabelung ändern) und bitte auch eventuell geänderte Einstellungen in PrusaSlicer nicht speichern.
+Damit Andere den Drucker ebenso einfach verwenden können, bitte keine Änderungen am Drucker vornehmen (also nicht das Bett leveln, Firmwareparameter oder Verkabelung ändern) und bitte auch eventuell geänderte Einstellungen in Cura nicht speichern.
 
 ### Vorbereitung und Druck
 
