@@ -1,4 +1,4 @@
-Unser Ender 2 Pro ist ein Relativ Zuverlässiger und Kleiner FDM 3D Drucker der in relativ Kurzer Zeit Gute Ergebnisse Liefert.
+Unser Ender 2 Pro ist ein Relativ Zuverlässiger und Kleiner FDM 3D Drucker der in recht Kurzer Zeit Gute Ergebnisse Liefert.
 ![IMG_0974](https://github.com/FreieMaker/makerspace/assets/88843037/2b5880db-6b95-4bcc-8019-bf1c9e113713)
 
 
