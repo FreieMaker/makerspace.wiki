@@ -15,7 +15,7 @@ Damit Andere den Drucker ebenso einfach verwenden können, bitte keine Änderung
 1. Falls noch nicht geschehen, Tower-PC einschalten und Programm Cura starten
 2. 3D-Modell in Cura ziehen und gegebenenfalls ausrichten ([mehr dazu](https://help.prusa3d.com/de/article/erster-druck-mit-prusaslicer_1753))
 3. Sicherstellen, dass oben Links als Drucker Ender 2 Pro ausgewählt ist
-4. Das korrekte Filament auswählen (z.B. für PLA CR10M Generic PLA)
+4. Das korrekte Filament auswählen (z.B. für PLA)
 5. Die gewünschte Druckeinstellung auswählen. Die Möglichkeiten sind:
 * Super Quality-0.12mm (feinstmöglicher Druck, nur für kleine Objekte geeignet (Bitte beachte, dass die Qualität von Details in der Draufsicht kaum durch diese Einstellungen beeinflusst werden kann. Diese werden vor allem durch die verbaute 0.6mm-Düse bestimmt.)
 * Dynamic Quality-0.16mm (feinere Details, längerer Druck (Falls zudem eine bessere optische Qualität erwünscht ist, und schlechtere mechanische Eigenschaften akzeptabel sind, so kann zudem die Temperatur in den Filamenteinstellungen vorübergehend um 5-10 Grad verringert werden)
