@@ -9,6 +9,7 @@ Wir haben folgende Geräte im Makerspace:
 * SLA 3D-Drucker (mit Kunstharz, momentan nicht öffentlich zugänglich)
 * [Stickmaschine](Stickmaschine)
 * Lasercutter [FabCreator FabCore 40W CO<sub>2</sub>](FabCore40), [Polymer_Identification.pdf](https://github.com/FreieMaker/makerspace/files/11472122/Polymer_Identification.pdf)
+* CNC Fräse (CNC 3018 Pro)
 * UV-Drucker [Roland VersaUV LEF12 i](UV-Drucker)
 * Schneideplotter [Silhouette Cameo](Schneideplotter)
 * [Transferpresse](Transferpresse)
